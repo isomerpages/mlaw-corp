@@ -1,5 +1,5 @@
 ---
-title: Speech by Minister Edwin Tong at the Bicentennial Sitting of the Court
+title: Speech by Minister for Law and Second Minister for Home Affairs Mr Edwin Tong SC at the Formal Sitting of the Court
 permalink: /speech-by-minister-edwin-tong-at-the-bicentennial-sitting-of-the-court/
 date: 2026-11-27
 layout: post
